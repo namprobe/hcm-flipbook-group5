@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quá Trình Hình Thành Tư Tưởng Hồ Chí Minh - DEMO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sound Toggle Button -->
+    <button id="soundToggle" class="sound-toggle" title="Bật/Tắt âm thanh">🔊</button>
+
+    <div class="container">
+        <h1 class="main-title">QUÁ TRÌNH HÌNH THÀNH VÀ PHÁT TRIỂN<br>TƯ TƯỞNG HỒ CHÍ MINH</h1>
+        
+        <div class="book-container">
+            <div class="book" id="book">
+                <!-- Trang bìa -->
+                <div class="page page-cover" data-page="0">
+                    <div class="page-content page-cover-content">
+                        <div class="cover-title">
+                            <h2>TƯ TƯỞNG</h2>
+                            <h1>HỒ CHÍ MINH</h1>
+                            <div class="cover-subtitle">Hành trình tìm đường cứu nước</div>
+                            <div class="cover-years">1890 - 1969</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trang 1 với ảnh demo -->
+                <div class="page" data-page="1">
+                    <div class="page-content phase-1">
+                        <div class="phase-header">PHẦN 1: THỜI KỲ HÌNH THÀNH TƯ TƯỞNG YÊU NƯỚC<br><span class="phase-date">(Trước 5/6/1911)</span></div>
+                        <h2 class="page-title">Nơi ươm mầm chí lớn</h2>
+                        <div class="decorative-line"></div>
+                        
+                        <!-- Ảnh demo từ Wikipedia -->
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Vietnamese_rice_paddies.jpg/800px-Vietnamese_rice_paddies.jpg" 
+                             alt="Đồng lúa Việt Nam - tượng trưng quê hương Nghệ Tĩnh" 
+                             class="page-image">
+                        <p class="image-caption">Cảnh đồng lúa xanh tươi - biểu tượng quê hương Nghệ Tĩnh</p>
+                        
+                        <div class="content-section">
+                            <h3>Cội nguồn quê hương & Gia đình</h3>
+                            <div class="text-content">
+                                <p><strong>Quê hương:</strong> Nghệ Tĩnh - vùng đất giàu truyền thống văn hóa, lao động và đấu tranh chống ngoại xâm.</p>
+                                <div class="family-info">
+                                    <p><strong>Gia đình:</strong></p>
+                                    <ul>
+                                        <li>Thân phụ: Nguyễn Sinh Sắc (1862-1929)</li>
+                                        <li>Thân mẫu: Hoàng Thị Loan (1868-1901)</li>
+                                    </ul>
+                                </div>
+                                <div class="highlight-box">
+                                    <p><em>Ý nghĩa:</em> Chính gia đình đã nuôi dưỡng tư tưởng và chí hướng cách mạng trong Người.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="page-number">1</div>
+                    </div>
+                </div>
+
+                <!-- Trang 9 với ảnh lịch sử quan trọng -->
+                <div class="page" data-page="9">
+                    <div class="page-content phase-5">
+                        <div class="phase-header">PHẦN 5: PHÁT TRIỂN & THẮNG LỢI<br><span class="phase-date">(29/1/1941 - 2/9/1969)</span></div>
+                        <h2 class="page-title">Khai sinh nước Việt Nam mới</h2>
+                        <div class="decorative-line"></div>
+                        
+                        <!-- Ảnh lịch sử Tuyên ngôn Độc lập -->
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Ho_Chi_Minh_proclaims_independence_2_September_1945.jpg/800px-Ho_Chi_Minh_proclaims_independence_2_September_1945.jpg" 
+                             alt="Bác Hồ đọc Tuyên ngôn Độc lập 2/9/1945" 
+                             class="page-image">
+                        <p class="image-caption">Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, 2/9/1945</p>
+                        
+                        <div class="content-section">
+                            <h3>Kỷ nguyên Độc lập - Tự do</h3>
+                            <div class="text-content">
+                                <div class="timeline-item">
+                                    <p><strong>1941-1946:</strong> Lãnh đạo giành độc lập dân tộc, mở ra kỷ nguyên độc lập gắn liền với CNXH.</p>
+                                </div>
+                                <div class="highlight-box major-event">
+                                    <p><strong>Ngày 2/9/1945:</strong> Đọc Tuyên ngôn Độc lập.</p>
+                                </div>
+                                <div class="goal-box">
+                                    <p><strong>Phương châm ngoại giao:</strong></p>
+                                    <p><em>"Dĩ bất biến, ứng vạn biến"</em></p>
+                                    <p class="small-text">(Lấy cái không đổi để đối phó với cái muôn nghìn thay đổi)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="page-number">9</div>
+                    </div>
+                </div>
+
+                <!-- Các trang khác giữ nguyên như file gốc... -->
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn" class="btn">◄ Trang trước</button>
+            <span id="pageInfo" class="page-info">Trang 0 / 11</span>
+            <button id="nextBtn" class="btn">Trang sau ►</button>
+        </div>
+        
+        <div style="text-align: center; margin-top: 20px; color: #f4e4c1;">
+            <p><strong>📌 ĐÂY LÀ FILE DEMO</strong> - Đã có ảnh mẫu ở Trang 1 và Trang 9</p>
+            <p>File gốc: <code>index.html</code> (không có ảnh, chỉ có placeholder)</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
