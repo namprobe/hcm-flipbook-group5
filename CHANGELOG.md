@@ -1,6 +1,56 @@
 # 📝 CHANGELOG - Nhật ký thay đổi
 
-## Version 2.0 - Cải tiến Font, Ảnh & Âm thanh (Hôm nay)
+## Version 3.0 - Auto-hide Controls & UX Enhancement (Hôm nay)
+
+### ✨ Tính năng mới
+
+#### 1. Auto-hide Controls cho TẤT CẢ thiết bị
+- ✅ Controls tự động ẩn sau 3-4 giây không tương tác
+- ✅ Hoạt động trên **desktop + mobile + tablet**
+- ✅ **Click/tap vào flipbook** để toggle (ẩn/hiện) controls
+- ✅ Di chuyển chuột để tạm hiện controls
+- ✅ Hover vào controls để giữ hiển thị
+- ✅ Smooth animation với `cubic-bezier` easing
+
+**File thay đổi:**
+- `script.js` - Logic auto-hide hoàn toàn mới
+- `styles.css` - Animation và transitions
+
+#### 2. Visual Feedback
+- ✅ Hint text trên desktop: "👆 Click để ẩn/hiện điều hướng"
+- ✅ Ẩn hint text trên mobile để tiết kiệm không gian
+- ✅ Subtle hover effect khi di chuột qua flipbook
+- ✅ Controls fade-in/out mượt mà hơn (0.4s)
+
+#### 3. Blur Fallback cho Android
+- ✅ Progressive enhancement với `@supports`
+- ✅ Android có blur: `rgba(139, 111, 71, 0.85)` + blur 10px
+- ⚠️ Android không blur: `rgba(90, 58, 26, 0.98)` (nền đậm)
+- ✅ Không bao giờ bị vỡ UI
+
+**File thay đổi:** `styles.css`
+
+#### 4. Mobile Optimization
+- ✅ iPhone 14 Pro Max: Aspect ratio 3:4, max-height 600px
+- ✅ Controls nhỏ gọn hơn: padding 8px 15px, font 0.8rem
+- ✅ Giảm zoom tự động với meta viewport
+- ✅ Smooth scrolling với `-webkit-overflow-scrolling`
+
+#### 5. Documentation
+- 📄 `BROWSER_SUPPORT.md` - Tài liệu chi tiết hỗ trợ trình duyệt
+- 📄 `README.md` - Hướng dẫn sử dụng auto-hide controls
+- 📄 Comments trong CSS về blur support
+
+### 🔧 Cải thiện
+
+- Transition mượt hơn: `0.4s cubic-bezier(0.4, 0.0, 0.2, 1)`
+- Controls transform `translateY(20px)` khi ẩn
+- Cursor pointer cho book element
+- Lock mechanism khi tương tác với controls
+
+---
+
+## Version 2.0 - Cải tiến Font, Ảnh & Âm thanh
 
 ### ✨ Tính năng mới
 
