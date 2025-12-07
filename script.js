@@ -98,6 +98,105 @@ class FlipBook {
 
         // Hỗ trợ swipe trên mobile
         this.initSwipeGestures();
+        
+        // Auto-hide controls trên mobile
+        this.initAutoHideControls();
+    }
+    
+    initAutoHideControls() {
+        const controls = document.querySelector('.controls');
+        const bookContainer = document.querySelector('.book-container');
+        const book = document.querySelector('.book');
+        let hideTimeout;
+        let isControlsLocked = false; // Khóa controls khi đang tương tác
+        
+        // Hàm show controls
+        const showControls = () => {
+            controls.classList.remove('hidden');
+            clearTimeout(hideTimeout);
+            
+            // Auto-hide sau 3 giây không tương tác (TẤT CẢ thiết bị)
+            if (!isControlsLocked) {
+                hideTimeout = setTimeout(() => {
+                    controls.classList.add('hidden');
+                }, 3000);
+            }
+        };
+        
+        // Hàm hide controls
+        const hideControls = () => {
+            clearTimeout(hideTimeout);
+            if (!isControlsLocked) {
+                hideTimeout = setTimeout(() => {
+                    controls.classList.add('hidden');
+                }, 3000);
+            }
+        };
+        
+        // Hàm toggle controls
+        const toggleControls = (e) => {
+            // Ngăn chặn click vào controls tự toggle
+            if (controls.contains(e.target)) {
+                return;
+            }
+            
+            // Toggle hiển thị
+            if (controls.classList.contains('hidden')) {
+                showControls();
+            } else {
+                controls.classList.add('hidden');
+                clearTimeout(hideTimeout);
+            }
+        };
+        
+        // Click vào book để toggle controls
+        book.addEventListener('click', toggleControls);
+        
+        // Mousemove để hiện controls tạm thời
+        bookContainer.addEventListener('mousemove', () => {
+            if (!isControlsLocked) {
+                showControls();
+            }
+        });
+        
+        // Touch để hiện controls
+        bookContainer.addEventListener('touchstart', () => {
+            if (!isControlsLocked) {
+                showControls();
+            }
+        });
+        
+        // Giữ controls hiển thị khi hover/touch vào nó
+        controls.addEventListener('mouseenter', () => {
+            isControlsLocked = true;
+            clearTimeout(hideTimeout);
+        });
+        
+        controls.addEventListener('mouseleave', () => {
+            isControlsLocked = false;
+            hideControls();
+        });
+        
+        controls.addEventListener('touchstart', (e) => {
+            e.stopPropagation(); // Ngăn toggle khi touch vào controls
+            isControlsLocked = true;
+            clearTimeout(hideTimeout);
+        });
+        
+        // Khi click nút trong controls, unlock sau khi xong
+        controls.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                setTimeout(() => {
+                    isControlsLocked = false;
+                    hideControls();
+                }, 500);
+            });
+        });
+        
+        // Khởi động auto-hide lần đầu (TẤT CẢ thiết bị)
+        hideTimeout = setTimeout(() => {
+            controls.classList.add('hidden');
+        }, 4000); // 4 giây lần đầu để user nhìn thấy
     }
 
     updatePageDisplay() {

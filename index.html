@@ -2,7 +2,9 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>Quá Trình Hình Thành Tư Tưởng Hồ Chí Minh</title>
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -11,9 +13,18 @@
     <button id="soundToggle" class="sound-toggle" title="Bật/Tắt âm thanh">🔊</button>
 
     <div class="container">
-        <h1 class="main-title">QUÁ TRÌNH HÌNH THÀNH VÀ PHÁT TRIỂN<br>TƯ TƯỞNG HỒ CHÍ MINH</h1>
+        <h1 class="main-title">Cơ Sở, Quá Trình Hình Thành Và Phát Triển 
+            Tư Tưởng Hồ Chí Minh
+            </h1>
         
         <div class="book-container">
+            <!-- Nút điều hướng nhúng trong flipbook -->
+            <div class="controls">
+                <button id="prevBtn" class="btn">◄ Trang trước</button>
+                <span id="pageInfo" class="page-info">Trang 0 / 11</span>
+                <button id="nextBtn" class="btn">Trang sau ►</button>
+            </div>
+            
             <div class="book" id="book">
                 <!-- Trang bìa -->
                 <div class="page page-cover" data-page="0">
@@ -356,12 +367,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-
-        <div class="controls">
-            <button id="prevBtn" class="btn">◄ Trang trước</button>
-            <span id="pageInfo" class="page-info">Trang 0 / 11</span>
-            <button id="nextBtn" class="btn">Trang sau ►</button>
         </div>
     </div>
 

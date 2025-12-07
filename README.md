@@ -4,6 +4,15 @@
 
 Flipbook tương tác về quá trình hình thành và phát triển tư tưởng Hồ Chí Minh, từ thời kỳ hình thành đến những thắng lợi vĩ đại của cách mạng Việt Nam.
 
+## Hỗ trợ trình duyệt
+
+✅ **iOS Safari** - Đầy đủ blur effect  
+✅ **Chrome Android** - Đầy đủ blur effect  
+⚠️ **Firefox Android** - Fallback (nền đậm, không blur)  
+✅ **Desktop** - Đầy đủ trên tất cả trình duyệt hiện đại
+
+Chi tiết: [BROWSER_SUPPORT.md](./BROWSER_SUPPORT.md)
+
 ## Nội dung
 
 Flipbook bao gồm 10 trang nội dung chính chia thành 5 phần:
@@ -32,17 +41,35 @@ Flipbook bao gồm 10 trang nội dung chính chia thành 5 phần:
 
 - **Hiệu ứng lật trang 3D** mượt mà và chân thực
 - **Màu sắc chuyển dần** từ nâu vàng (giấy cũ) sang đỏ hào hùng
-- **Font chữ tiếng Việt** (Merriweather) hiển thị đẹp, rõ ràng
-- **Khu vực chèn ảnh** đã được thiết kế sẵn cho mỗi trang
-- **Hiệu ứng âm thanh** khi lật trang (có thể bật/tắt)
-- **Responsive design** hoạt động tốt trên mọi thiết bị
+- **Font chữ tiếng Việt** (EB Garamond) hiển thị đẹp, hỗ trợ dấu sắc/huyền hoàn hảo
+- **Khung ảnh cổ điển** với hiệu ứng giấy cũ, viền gỗ 3 lớp
+- **Auto-hide Controls** thông minh:
+  - ✨ Tự động ẩn sau 3-4 giây không tương tác
+  - 👆 **Click vào flipbook** để toggle (ẩn/hiện) điều hướng
+  - 🖱️ Di chuyển chuột để tạm hiện controls
+  - 📱 Hoạt động trên **TẤT CẢ** thiết bị (desktop + mobile)
+- **Hiệu ứng âm thanh** lật giấy chân thực (có thể bật/tắt)
+- **Responsive design** hoạt động tốt trên mọi kích thước màn hình
 - **Điều khiển đa dạng:**
-  - Nút bấm Trang trước/Trang sau
+  - Nút bấm Trang trước/Trang sau (auto-hide)
   - Phím mũi tên trái/phải
   - Vuốt (swipe) trên mobile
-  - Nút bật/tắt âm thanh
+  - Nút bật/tắt âm thanh (góc phải trên)
 
 ## Cách sử dụng
+
+### 💡 Tính năng Auto-hide Controls
+
+Controls (nút điều hướng) sẽ **tự động ẩn** sau 3-4 giây để bạn thưởng thức flipbook không bị che khuất:
+
+- **Để hiện controls**: Di chuyển chuột hoặc chạm vào màn hình
+- **Để toggle (ẩn/hiện)**: Click/tap vào bất kỳ đâu trên flipbook
+- **Để giữ controls luôn hiện**: Hover chuột vào controls (desktop)
+- **Sau khi lật trang**: Controls tự ẩn sau 3 giây
+
+👉 *Mẹo*: Trên desktop, hover vào flipbook sẽ thấy hint "👆 Click để ẩn/hiện điều hướng"
+
+---
 
 ### 1. Mở trực tiếp trên trình duyệt
 
