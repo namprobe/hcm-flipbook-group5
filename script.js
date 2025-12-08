@@ -2,7 +2,7 @@
 class FlipBook {
     constructor() {
         this.currentPage = 0;
-        this.totalPages = 27; // 0-27 (28 trang: 0=bìa, 1=mục lục, 2-10=PHẦN 1, 11-20=PHẦN 2, 21-27=PHẦN 3+bìa cuối)
+        this.totalPages = 28; // 0-28 (29 trang: 0=bìa, 1=thông tin, 2=mục lục, 3-11=PHẦN 1, 12-21=PHẦN 2, 22-28=PHẦN 3+bìa cuối)
         this.pages = document.querySelectorAll('.page');
         this.prevBtn = document.getElementById('prevBtn');
         this.nextBtn = document.getElementById('nextBtn');
