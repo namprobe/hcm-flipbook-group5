@@ -127,6 +127,24 @@ Sau đó:
 
 **Repo GitHub:** https://github.com/namprobe/hcm-flipbook-group5
 
+**⚠️ Nếu giao diện trên Vercel bị lỗi (khác local):**
+
+Nguyên nhân: Browser cache hoặc Vercel CDN cache file cũ
+
+**Giải pháp:**
+```bash
+# Deploy bằng script mới (có cache busting)
+.\deploy-vercel.ps1
+
+# Sau đó HARD RELOAD browser:
+# - Chrome/Edge: Ctrl + Shift + R
+# - Firefox: Ctrl + Shift + R  
+# - Safari: Cmd + Shift + R
+# - Mobile: Thử Incognito mode
+```
+
+📄 Chi tiết: Xem file `VERCEL_FIX.md`
+
 ## Cấu trúc dự án
 
 ```
